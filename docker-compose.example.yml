@@ -7,9 +7,9 @@ services:
       POSTGRES_PASSWORD: change-me
       POSTGRES_DB: tresamigos
     ports:
-      - "5434:5432"
+      - "127.0.0.1:5434:5432"
 
   redis:
     image: redis:7.4.12-alpine3.22
     ports:
-      - "6380:6379"
+      - "127.0.0.1:6380:6379"
